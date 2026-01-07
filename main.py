@@ -1,10 +1,10 @@
+import os
 import telebot
 
-
-BOT_TOKEN = 8407285717:AAETujurb4JgYd33i990rVFUx_lbArmgzg0
+TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = 463942368
+bot = telebot.TeleBot(TOKEN)
 
-bot = telebot.TeleBot(BOT_TOKEN)
 
 @bot.message_handler(commands=['start'])
 def start_message(message):
